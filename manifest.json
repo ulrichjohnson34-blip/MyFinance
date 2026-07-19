@@ -1,0 +1,17 @@
+{
+  "name": "Mes Finances",
+  "short_name": "Mes Finances",
+  "description": "Gestion des finances personnelles : revenus, dépenses, budgets mensuels et alertes de plafond.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101815",
+  "theme_color": "#101815",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
